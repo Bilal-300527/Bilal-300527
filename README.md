@@ -1,3 +1,4 @@
+<div align="center">
 # 👋 Hi, I'm Mohammad Bilal
 
 <div align="center">
