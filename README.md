@@ -1,12 +1,10 @@
 <div align="center">
 
-# 👋 Hi, I'm Mohammad Bilal
+<h1>👋 Hi, I'm Mohammad Bilal</h1>
+
+<h3>Frontend Web Developer | Aspiring Full Stack Developer</h3>
 
 </div>
-
-<div align="center">
-
-### Frontend Web Developer | Aspiring Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Frontend+Web+Developer;Building+Responsive+Web+Applications;Learning+JavaScript+%26+React;Exploring+Modern+Frontend+Technologies;Turning+Ideas+Into+Digital+Experiences" alt="Typing SVG" />
 
