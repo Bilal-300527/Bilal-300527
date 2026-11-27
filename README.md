@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Mohammad Bilal
 
+<div align="center">
+
 ### Frontend Web Developer | Aspiring Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Frontend+Web+Developer;Building+Responsive+Web+Applications;Learning+JavaScript+%26+React;Exploring+Modern+Frontend+Technologies;Turning+Ideas+Into+Digital+Experiences" alt="Typing SVG" />
@@ -20,6 +22,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=Bilal-300527&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views" />
 
+</div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -39,21 +43,27 @@
 
 ### 🌐 Frontend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react&theme=dark" alt="Frontend Technologies" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react&theme=dark" alt="Frontend Technologies" />
+
+</div>
 
 ### ⚙️ Backend Development & Database
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Backend and Database Technologies" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Backend and Database Technologies" />
+
+</div>
 
 ### 🔧 Tools & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Development Tools" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Development Tools" />
+
+</div>
 
 ---
 
@@ -69,11 +79,13 @@ Here are some projects I've developed while improving my practical development s
 | 💰 Budget Calculator | Application for managing and calculating budgets. | HTML, CSS, JavaScript | [Visit](https://bilal-300527.github.io/Budget-Calculator/) |
 | 💱 Currency Converter | Currency conversion application with a focus on PKR. | HTML, CSS, JavaScript | [Repositories](https://github.com/Bilal-300527?tab=repositories) |
 
-<p align="center">
-  <a href="https://github.com/Bilal-300527?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
-  </a>
-</p>
+<div align="center">
+
+<a href="https://github.com/Bilal-300527?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+</a>
+
+</div>
 
 ---
 
@@ -81,13 +93,13 @@ Here are some projects I've developed while improving my practical development s
 
 <div align="center">
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bilal-300527&theme=tokyonight" alt="GitHub Statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bilal-300527&theme=tokyonight" alt="GitHub Statistics" />
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bilal-300527&theme=tokyonight" alt="Most Used Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bilal-300527&theme=tokyonight" alt="Most Used Languages" />
 
-  <br/><br/>
+<br/><br/>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=Bilal-300527&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Bilal-300527&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -97,11 +109,11 @@ Here are some projects I've developed while improving my practical development s
 
 <div align="center">
 
-  <img width="100%" src="https://ghchart.rshah.org/2563eb/Bilal-300527" alt="GitHub Contribution Graph" />
+<img width="100%" src="https://ghchart.rshah.org/2563eb/Bilal-300527" alt="GitHub Contribution Graph" />
 
-  <br/><br/>
+<br/><br/>
 
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bilal-300527&theme=tokyonight" alt="GitHub Profile Summary" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bilal-300527&theme=tokyonight" alt="GitHub Profile Summary" />
 
 </div>
 
@@ -142,6 +154,8 @@ I believe that becoming a better developer requires consistency, curiosity, prob
 
 I enjoy turning ideas into functional applications, learning from mistakes, and improving my coding skills through practical experience.
 
+<div align="center">
+
 ```javascript
 const developer = {
   name: "Mohammad Bilal",
@@ -160,6 +174,8 @@ while (true) {
   improveEveryDay();
 }
 ```
+
+</div>
 
 ---
 
