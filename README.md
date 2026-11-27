@@ -1,5 +1,3 @@
- <div align="center">
-
 # 👋 Hi, I'm Mohammad Bilal
 
 ### Frontend Web Developer | Aspiring Full Stack Developer
@@ -9,7 +7,7 @@
 📍 Karachi, Pakistan
 
 <p align="center">
-  <a href="https://my-portfolio-bilal-2646.vercel.app/">
+  <a href="https://react-portfolio-gamma-eosin.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/Bilal-300527">
@@ -22,18 +20,17 @@
 
 <img src="https://komarev.com/ghpvc/?username=Bilal-300527&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views" />
 
-</div>
-
 ---
 
 ## 👨‍💻 About Me
 
 - 💻 I'm a passionate **Frontend Web Developer** from Karachi, Pakistan.
 - 🎓 Learning Web and Application Development at **Saylani Mass IT Training (SMIT)**.
-- 🌱 Currently improving my skills in JavaScript, React.js, and modern frontend development.
-- ⚛️ Interested in building responsive, interactive, and user-friendly web applications.
-- 🎯 Working towards becoming a professional **Full Stack Developer**.
+- 🌱 Continuously improving my skills in JavaScript, React.js, and modern frontend development.
+- ⚛️ Interested in creating responsive, interactive, and user-friendly web applications.
+- 🔥 Exploring backend development, databases, and full-stack technologies.
 - 🧠 I enjoy problem-solving, debugging, and learning through practical projects.
+- 🎯 Working towards becoming a professional **Full Stack Developer**.
 - 🤝 Open to internships, collaboration, and opportunities to gain real-world experience.
 
 ---
@@ -66,9 +63,9 @@ Here are some projects I've developed while improving my practical development s
 
 | Project | Description | Technologies | Live Demo |
 |---|---|---|---|
-| 🌐 Portfolio Website | Personal portfolio showcasing my skills and projects. | HTML, CSS, JavaScript | [Visit](https://my-portfolio-bilal-2646.vercel.app/) |
+| 🌐 Portfolio Website | Personal portfolio showcasing my skills, experience, and projects. | React.js, CSS, JavaScript | [Visit](https://react-portfolio-gamma-eosin.vercel.app/) |
 | 🧮 Calculator | Interactive calculator with mathematical operations. | HTML, CSS, JavaScript | [Visit](https://bilal-300527.github.io/Calculator/) |
-| 📝 To-Do List | Task management app with add, edit, and delete functionality. | HTML, CSS, JavaScript | [Visit](https://bilal-300527.github.io/To-Do-List/) |
+| 📝 To-Do List | Task management application with add, edit, and delete functionality. | HTML, CSS, JavaScript | [Visit](https://bilal-300527.github.io/To-Do-List/) |
 | 💰 Budget Calculator | Application for managing and calculating budgets. | HTML, CSS, JavaScript | [Visit](https://bilal-300527.github.io/Budget-Calculator/) |
 | 💱 Currency Converter | Currency conversion application with a focus on PKR. | HTML, CSS, JavaScript | [Repositories](https://github.com/Bilal-300527?tab=repositories) |
 
@@ -112,7 +109,7 @@ Here are some projects I've developed while improving my practical development s
 
 ## 📚 Currently Learning
 
-I'm continuously improving my technical knowledge through practical development and hands-on projects.
+I'm continuously improving my technical knowledge through practical development, hands-on projects, and consistent learning.
 
 - ✅ HTML5 and CSS3
 - ✅ Responsive Web Design
@@ -121,6 +118,7 @@ I'm continuously improving my technical knowledge through practical development 
 - 🔄 Asynchronous JavaScript, Promises, and Fetch API
 - 🔄 React.js and Component-Based Development
 - 📖 TypeScript and Object-Oriented Programming
+- 📖 Backend Development and Database Integration
 - 🎯 Building Interactive and Modern Web Applications
 
 ---
@@ -130,10 +128,11 @@ I'm continuously improving my technical knowledge through practical development 
 - Strengthen my JavaScript and React.js fundamentals.
 - Develop professional and responsive web interfaces.
 - Improve my problem-solving and debugging skills.
-- Build more interactive and user-friendly applications.
+- Learn backend development and database management.
+- Build full-stack applications using modern technologies.
 - Gain practical experience through internships and real-world projects.
 - Collaborate with developers and contribute to meaningful projects.
-- Maintain consistency and improve my GitHub portfolio.
+- Maintain consistency and continuously improve my GitHub portfolio.
 
 ---
 
@@ -141,12 +140,15 @@ I'm continuously improving my technical knowledge through practical development 
 
 I believe that becoming a better developer requires consistency, curiosity, problem-solving, and continuous improvement.
 
+I enjoy turning ideas into functional applications, learning from mistakes, and improving my coding skills through practical experience.
+
 ```javascript
 const developer = {
   name: "Mohammad Bilal",
   role: "Frontend Web Developer",
   learning: ["JavaScript", "React.js", "TypeScript"],
-  goal: "Become a Professional Developer",
+  exploring: ["Backend Development", "Full Stack Development"],
+  goal: "Become a Professional Full Stack Developer",
   location: "Karachi, Pakistan",
   mindset: "Learn, Build, Improve"
 };
@@ -167,7 +169,7 @@ I'm always interested in connecting with developers, learning new technologies, 
 
 <div align="center">
 
-<a href="https://my-portfolio-bilal-2646.vercel.app/">
+<a href="https://react-portfolio-gamma-eosin.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://github.com/Bilal-300527">
