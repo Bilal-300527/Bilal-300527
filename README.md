@@ -154,7 +154,6 @@ I believe that becoming a better developer requires consistency, curiosity, prob
 
 I enjoy turning ideas into functional applications, learning from mistakes, and improving my coding skills through practical experience.
 
-<div align="center">
 
 ```javascript
 const developer = {
@@ -175,7 +174,6 @@ while (true) {
 }
 ```
 
-</div>
 
 ---
 
